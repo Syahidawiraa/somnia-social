@@ -1,0 +1,25 @@
+# File Uploads & Media
+/uploads/*
+!/uploads/.htaccess
+!/uploads/index.php
+
+# Environment variables & Configuration (Optional but recommended)
+# /config/db.php
+
+# Composer (jika nantinya menggunakan composer)
+vendor/
+composer.phar
+composer.lock
+
+# Node Modules (jika ada JS build tools)
+node_modules/
+package-lock.json
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db

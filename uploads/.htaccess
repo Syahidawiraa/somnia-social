@@ -1,0 +1,14 @@
+# Disable script execution
+<FilesMatch "\.(php|php3|php4|php5|php7|php8|phtml|pl|py|jsp|asp|htm|html|shtml|sh|cgi)$">
+    SetHandler None
+    Require all denied
+</FilesMatch>
+
+# Force download for potentially dangerous types, just in case
+<FilesMatch "\.(html|htm|js|swf)$">
+    ForceType application/octet-stream
+    Header set Content-Disposition attachment
+</FilesMatch>
+
+# Prevent directory listing
+Options -Indexes
